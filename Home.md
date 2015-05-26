@@ -1,0 +1,2 @@
+BIOS  
+Disable Intel VT
